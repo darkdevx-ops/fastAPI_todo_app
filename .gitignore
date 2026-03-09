@@ -1,0 +1,19 @@
+# Virtual Environment
+myenv/
+todoenv/
+venv/
+env/
+ENV/
+
+
+# IDEs
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+.env
+__pycache__/
+*.pyc
