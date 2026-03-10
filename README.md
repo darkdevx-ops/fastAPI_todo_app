@@ -12,3 +12,7 @@
 -- Delete :- for deleting we used Delete method of RESTAPI
 
 # 2nd we have model.py file in which we discribe a stucture to store data, we used pydantic for validation purpose
+
+# 3rd we have db_model.py file in which we have discribe the table schema for our database
+
+# 4th we have db.py file in which we perform the database connection
