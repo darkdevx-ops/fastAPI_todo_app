@@ -1,6 +1,6 @@
 from pydantic import BaseModel
 from datetime import datetime
-from db_model import TaskStatus
+from app.db_model import TaskStatus
 from typing import Optional
 
 class Task(BaseModel):
